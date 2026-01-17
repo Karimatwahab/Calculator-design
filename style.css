@@ -9,7 +9,6 @@ body {
      display: flex;
      align-items: center;
      justify-content: center;
-     flex-direction: column;
      height: 100vh;
      background-color: #e3f3fd;
 }
@@ -20,6 +19,8 @@ body {
      height: 530px;
      border-radius: 18px;
      display: flex;
+     flex-direction: row;
+
 }
 
 .left-cont {
@@ -219,4 +220,26 @@ h1 {
 .total-amount {
      margin-top: 15px;
      font-size: 35px;
+}
+
+@media (max-width: 768px) {
+
+
+     .container {
+          flex-direction: column;
+
+          height: 100%;
+
+     }
+
+     .left-cont,
+     .right-cont {
+          width: 100%;
+          padding: 30px;
+          border-radius: 0;
+     }
+
+     .header {
+          display: inline;
+     }
 }
