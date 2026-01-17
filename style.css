@@ -1,0 +1,222 @@
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+
+body {
+     font-family: "Plus Jakarta Sans", sans-serif;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     flex-direction: column;
+     height: 100vh;
+     background-color: #e3f3fd;
+}
+
+.container {
+     background-color: white;
+     width: 800px;
+     height: 530px;
+     border-radius: 18px;
+     display: flex;
+}
+
+.left-cont {
+     width: 50%;
+     padding: 40px;
+}
+
+.header {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     padding-bottom: 20px;
+}
+
+.header h2 {
+     color: #122f3f;
+     font-size: 20px;
+}
+
+.header a {
+     color: #4e6e7e;
+     font-size: 14px;
+
+}
+
+.mortage-text {
+     margin: 15px 0 8px;
+     color: #4e6e7e;
+     font-size: 14px;
+
+}
+
+.input-box {
+     position: relative;
+}
+
+.input-box input {
+     width: 100%;
+     margin: 8px 0;
+     padding: 12px;
+     border-radius: 4px;
+     outline: none;
+     font-size: 15px;
+     border: 1px solid #4e6e7e;
+     font-weight: bold;
+     font-size: 16px;
+     color: #122f3f;
+}
+
+#input-text {
+     padding-left: 50px;
+     font-weight: bold;
+     font-size: 16px;
+     color: #122f3f;
+}
+
+.pounds {
+     position: absolute;
+     left: 1px;
+     top: 50%;
+     transform: translateY(-50%);
+     background-color: #e3f3fd;
+     font-weight: bold;
+     color: #4e6e7e;
+     padding: 10px;
+     border-top-left-radius: 4px;
+     border-bottom-left-radius: 4px;
+}
+
+.term-rate {
+     display: flex;
+     gap: 20px;
+     position: relative;
+}
+
+.years {
+     position: absolute;
+     right: 1px;
+     transform: translateY(50%);
+     bottom: 50%;
+     background-color: #e3f3fd;
+     font-weight: bold;
+     color: #4e6e7e;
+     padding: 10px;
+     font-size: 16px;
+}
+
+.per {
+     position: absolute;
+     right: 1px;
+     transform: translateY(50%);
+     bottom: 50%;
+     background-color: #e3f3fd;
+     font-weight: bold;
+     color: #4e6e7e;
+     padding: 10px;
+     font-size: 16px;
+}
+
+.type {
+     margin-top: 15px;
+     color: #4e6e7e;
+     font-size: 14px;
+
+}
+
+.repayment {
+     width: 100%;
+     margin: 11px 0;
+     padding: 12px;
+     border-radius: 4px;
+     outline: none;
+     font-size: 15px;
+     border: 1px solid #d7da2f;
+     font-weight: bold;
+     font-size: 16px;
+     color: #4e6e7e;
+     /* background-color: #f8f4f8; */
+}
+
+.repayment:hover {
+     background-color: #f8f4f8;
+     cursor: pointer;
+}
+
+input[type='radio'] {
+     accent-color: #d7da2f;
+}
+
+.calculate-btn {
+     width: 75%;
+     padding: 12px;
+     margin: 20px 0;
+     border-radius: 30px;
+     color: #122f3f;
+     font-size: 16px;
+     font-weight: bold;
+     background-color: #d7da2f;
+     border: none;
+}
+
+
+
+.right-cont {
+     width: 50%;
+     background-color: #122f3f;
+     border-bottom-left-radius: 60px;
+     color: #e3f3fd;
+     padding: 40px;
+     border-top-right-radius: 18px;
+     border-bottom-right-radius: 18px;
+}
+
+.right-cont h3 {
+     margin-bottom: 20px;
+     font-size: 18px;
+     color: white;
+
+}
+
+
+.result-text {
+     font-size: 13px;
+     color: #a4c0ce;
+     margin-bottom: 30px;
+
+}
+
+.result-cont {
+     width: 100%;
+     border-top: 3px solid #d7da2f;
+     height: 250px;
+     background-color: #031722;
+     border-radius: 7px;
+     padding: 20px 30px;
+
+}
+
+.monthly-result {
+     font-size: 13px;
+     color: #a4c0ce;
+     padding-bottom: 15px;
+}
+
+h1 {
+     padding-bottom: 25px;
+     font-size: 45px;
+     color: #d7da2f;
+}
+
+.total-text {
+     margin-top: 30px;
+     font-size: 14px;
+     color: #a5c0ce;
+}
+
+.total-amount {
+     margin-top: 15px;
+     font-size: 35px;
+}
